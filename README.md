@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good morning, I'm Wichita889
 
-<!--
-**Wichita889/Wichita889** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who big on bouldering
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Speaks German.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a DevOps engineer. Learning, building, repeating. Based in Chennai.
+
+**What are you working on right now?**
+Learning Go and Kotlin; Exploring developer tooling; Building a data pipeline.
+
+**What are you interested in?**
+Mostly clean code and type systems.
+
+_Thanks for stopping by!_
